@@ -1,0 +1,8 @@
+Flag 1: FLAG{DNS_DISCOVERY_WINNER}
+Found by: robots.txt with dev.ctf.geekink.local Host header
+
+Flag 2: FLAG{NMAP_DISCOVERY_SUCCESS}
+Found by: X-Debug-Info header on port 8081
+
+Flag 3: FLAG{BASIC_SQLI_SUCCESS}
+Found by: SQL injection payload to /auth endpoint
